@@ -13,7 +13,7 @@ GitHub Repo ➡️ [Main Repository](https://github.com/portiajefferson/redline-
 
 ### ✅ Team Roles
 Overview of contributor responsibilities, tasks, and tools used.
-➡️ [Roles Overview](../blob/main/docs/roles/project-manager.md)
+➡️ [Roles Overview](https://github.com/portiajefferson/redline-revealer/tree/main/docs/roles)
 
 ### 🚀 How to Run Locally
 - Clone the repository
@@ -45,10 +45,10 @@ Track current prompt engineering for the legal assistant:
 ---
 
 ## 👥 Contributors
-- Portia Jefferson – Project Manager, DevOps
-- Henok Tariku – Data Analyst *(confirmed)*
-- Esthefany Humpire – AI Integration *(confirmed)*
-- Winnie Atieno – TBD (tentative Data Analyst or Full-stack)
-- Megan Nepshinsky – Full-Stack Developer *(tentative)*
+- [Portia Jefferson](../blob/main/docs/roles/project-manager.md) – Project Manager, DevOps
+- [Henok Tariku](../blob/main/docs/roles/data-analyst.md) – Data Analyst *(confirmed)*
+- [Esthefany Humpire](../blob/main/docs/roles/ai-integration.md) – AI Integration *(confirmed)*
+- [Winnie Atieno](../blob/main/docs/roles/data-analyst.md) – TBD (tentative Data Analyst or Full-stack)
+- [Megan Nepshinsky](../blob/main/docs/roles/frontend.md) – Full-Stack Developer *(tentative)*
 
 Let us know in Discussions if you need help or want to propose wiki edits!
