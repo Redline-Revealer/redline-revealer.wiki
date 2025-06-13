@@ -45,10 +45,10 @@ Track current prompt engineering for the legal assistant:
 ---
 
 ## 👥 Contributors
-- [Portia Jefferson](../blob/main/docs/roles/project-manager.md) – Project Manager, DevOps
-- [Henok Tariku](../blob/main/docs/roles/data-analyst.md) – Data Analyst *(confirmed)*
-- [Esthefany Humpire](../blob/main/docs/roles/ai-integration.md) – AI Integration *(confirmed)*
-- [Winnie Atieno](../blob/main/docs/roles/data-analyst.md) – TBD (tentative Data Analyst or Full-stack)
-- [Megan Nepshinsky](../blob/main/docs/roles/frontend.md) – Full-Stack Developer *(tentative)*
+- Portia Jefferson – [Project Manager](../blob/main/docs/roles/project-manager.md), [DevOps](../blob/main/docs/roles/devops.md)
+- Henok Tariku – [Data Analyst](../blob/main/docs/roles/data-analyst.md) *(confirmed)*
+- Esthefany Humpire – [AI Integration](../blob/main/docs/roles/ai-integration.md) *(confirmed)*
+- Winnie Atieno – [TBD (tentative Data Analyst or Full-stack)](../blob/main/docs/roles/data-analyst.md)
+- Megan Nepshinsky – [Full-Stack Developer](../blob/main/docs/roles/frontend.md) *(tentative)*
 
 Let us know in Discussions if you need help or want to propose wiki edits!
