@@ -49,6 +49,6 @@ Track current prompt engineering for the legal assistant:
 - Henok Tariku – [Data Analyst](../blob/main/docs/roles/data-analyst.md) *(confirmed)*
 - Esthefany Humpire – [AI Integration](../blob/main/docs/roles/ai-integration.md) *(confirmed)*
 - Winnie Atieno – [TBD (tentative Data Analyst or Full-stack)](../blob/main/docs/roles/data-analyst.md)
-- Megan Nepshinsky – [Full-Stack Developer](../blob/main/docs/roles/frontend.md) *(tentative)*
+- Megan Nepshinsky – [Full-Stack Developer](../blob/main/docs/roles/frontend.md) *(confirmed)*
 
 Let us know in Discussions if you need help or want to propose wiki edits!
